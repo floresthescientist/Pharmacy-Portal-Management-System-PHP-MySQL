@@ -1,0 +1,136 @@
+/* Pharmacy Portal 2.0 — simple shared styles */
+
+body {
+    margin: 0;
+    font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+    font-size: 15px;
+    color: #1f2937;
+    background: #f3f6f9;
+}
+
+/* Header bar with the page title and navigation */
+header {
+    background: #1f6f6b;
+    color: #fff;
+    padding: 18px 32px;
+}
+
+header h1 {
+    margin: 0 0 8px;
+    font-size: 24px;
+    font-weight: 600;
+}
+
+nav {
+    color: #a7d3cf;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* Page content card */
+main {
+    max-width: 1000px;
+    margin: 28px auto;
+    padding: 24px 32px;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+}
+
+main a {
+    color: #1f6f6b;
+}
+
+h2 {
+    font-size: 18px;
+    color: #1f6f6b;
+    margin-top: 24px;
+}
+
+li {
+    margin: 6px 0;
+}
+
+/* Forms */
+label {
+    display: inline-block;
+    font-weight: 600;
+    margin-right: 8px;
+}
+
+input,
+select,
+textarea {
+    margin-left: 6px;
+    padding: 7px 10px;
+    font: inherit;
+    font-weight: normal;
+    border: 1px solid #c7d0da;
+    border-radius: 5px;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: #1f6f6b;
+}
+
+textarea {
+    vertical-align: top;
+    width: 300px;
+    height: 60px;
+}
+
+button {
+    margin-left: 6px;
+    padding: 8px 18px;
+    font: inherit;
+    font-weight: 600;
+    color: #fff;
+    background: #1f6f6b;
+    border: 0;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #185a57;
+}
+
+/* Tables */
+table {
+    width: 100%;
+    margin-top: 14px;
+    border-collapse: collapse;
+    border: 1px solid #dde3ea;
+}
+
+th,
+td {
+    padding: 9px 12px;
+    text-align: left;
+    border: 1px solid #dde3ea;
+}
+
+th {
+    background: #e6f2f1;
+    color: #134e4a;
+    font-weight: 600;
+}
+
+tbody tr:nth-child(even) {
+    background: #f8fafb;
+}
+
+tbody tr:hover {
+    background: #eef7f6;
+}
